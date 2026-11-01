@@ -1,8 +1,8 @@
-**@fest-lib/core v0.1.35**
+**@fest-lib/core v0.1.36**
 
 ***
 
-# @fest-lib/core v0.1.35
+# @fest-lib/core v0.1.36
 
 ## Classes
 
