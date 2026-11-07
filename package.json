@@ -1,7 +1,7 @@
 {
     "name": "@fest-lib/core",
     "description": "fest-lib core: getValue, type guards, deferred promises, paths, time, grid math",
-    "version": "0.1.39",
+    "version": "0.1.40",
     "license": "MIT",
     "type": "module",
     "sideEffects": false,
@@ -59,8 +59,8 @@
         "@types/node": ">=26.4.1",
         "typedoc": ">=0.23.25",
         "typedoc-plugin-markdown": ">=3.17.1",
-        "typescript": ">=6.0.3",
-        "vite": ">=8.2.2",
+        "typescript": ">=7.0.2",
+        "vite": ">=8.2.4",
         "vite-plugin-dynamic-import": ">=1.6.0",
         "vite-plugin-external": ">=8.0.3"
     }
