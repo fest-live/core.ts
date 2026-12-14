@@ -3,6 +3,10 @@ installDomConstructorPolyfills();
 import "./utils/PromiseTry";
 
 //
+export * from "./runtime/diagnostics";
+export * from "./runtime/scheduler";
+
+//
 export * from "./utils/PromiseUtils";
 export * from "./utils/Resolved";
 export * from "./utils/ChannelUtils";

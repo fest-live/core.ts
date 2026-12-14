@@ -1,0 +1,22 @@
+export type WeakKey = object | Function;
+export type keyType = string | number | symbol;
+export declare const isIterable: (obj: any) => boolean;
+export declare const isKeyType: (prop: keyType | any) => boolean;
+export declare const isValidObj: (obj?: any) => boolean;
+export declare const mergeByKey: (items: any[] | Set<any>, key?: string) => unknown[];
+export declare const removeExtra: (target: any, value: any, name?: keyType | null) => any;
+export declare const objectAssign: (target: any, value: any, name?: keyType | null, removeNotExists?: boolean, mergeKey?: string) => any;
+export declare const bindFx: (target: any, fx: any) => any;
+export declare const bindCtx: (target: any, fx: any) => any;
+export declare const callByProp: (unwrap: any, prop: keyType, cb: any, ctx: any) => any;
+export declare const objectAssignNotEqual: (dst: any, src?: {}) => any;
+export declare const callByAllProp: (unwrap: any, cb: any, ctx: any) => void;
+export declare const isObjectNotEqual: (a: any, b: any) => any;
+export declare const isNotEqual: (a: any, b: any) => any;
+export declare const boundCtx: any;
+export declare const isArrayInvalidKey: (key: keyType | null | undefined | any, src?: any) => boolean;
+export declare const inProxy: WeakMap<globalThis.WeakKey, any>;
+export declare const contextify: (pc: any, name: any) => any;
+export declare const deepOperateAndClone: (obj: any, operation: (el: any, key: number | string, obj: any) => any, $prev?: [any, number | string] | null) => any;
+export declare const bindEvent: (on: any, key: string, value: any) => any;
+//# sourceMappingURL=Object.d.ts.map
