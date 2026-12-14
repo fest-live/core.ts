@@ -66,5 +66,5 @@ export declare const isTypedArray: (value: any) => boolean;
 export declare const isSymbol: (sym: unknown) => boolean;
 export declare const isPromise: <T extends object | Function | unknown>(target: T | Promise<T>) => boolean;
 export declare const isCanTransfer: (obj: any) => boolean;
-export declare const defaultByType: (a: any) => false | 0 | "" | 0n | null | undefined;
+export declare const defaultByType: (a: any) => false | "" | 0 | 0n | null | undefined;
 //# sourceMappingURL=Primitive.d.ts.map
